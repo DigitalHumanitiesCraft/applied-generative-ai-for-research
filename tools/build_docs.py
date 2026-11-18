@@ -47,6 +47,7 @@ REPOSITORY_URL = (
     "https://github.com/DigitalHumanitiesCraft/applied-generative-ai-for-research"
 )
 PUBLISHER_URL = "https://dhcraft.org"
+IMPRINT_URL = "https://dhcraft.org/imprint/"
 
 LANGS = ("en", "de")
 OTHER = {"en": "de", "de": "en"}
@@ -70,6 +71,7 @@ UI = {
         "generated": f"Generated from the manuscript of the {BOOK_TITLE} repository, state of",
         "switch_hint": "Read this chapter in German",
         "licence": "Manuscript text CC BY 4.0, code MIT",
+        "imprint": "Imprint",
         "status": {
             "skeleton": "Skeleton",
             "drafted": "Draft",
@@ -92,6 +94,7 @@ UI = {
         "generated": f"Erzeugt aus dem Manuskript des Repositoriums {BOOK_TITLE}, Stand",
         "switch_hint": "Dieses Kapitel auf Englisch lesen",
         "licence": "Manuskripttext CC BY 4.0, Code MIT",
+        "imprint": "Impressum",
         "status": {
             "skeleton": "Skelett",
             "drafted": "Entwurf",
@@ -484,6 +487,7 @@ def _footer(lang: str, prefix: str, date: str) -> str:
 <p class="colophon-note">{html.escape(ui["generated"])} {html.escape(date)}.
 <a href="{REPOSITORY_URL}">Repository</a>.</p>
 <p class="colophon-note">{html.escape(ui["licence"])}.</p>
+<p class="colophon-note">{html.escape(ui["imprint"])}: <a href="{IMPRINT_URL}">{IMPRINT_URL}</a></p>
 </div>
 </footer>
 """
