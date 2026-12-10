@@ -9,7 +9,7 @@ method:
 status: draft
 language: en
 created: "2026-08-22"
-updated: "2026-11-14"
+updated: "2026-12-10"
 related: [specification, state]
 ---
 
@@ -101,3 +101,7 @@ The removal stopped at the original. The Markdown representation, the distillate
 ## 2026-11-14 — The handoff document dissolved into the journal
 
 The operator decided on 2026-11-14 that a Promptotyping repository keeps no `knowledge/handoff.md` and that the journal opens with what is open. The handoff of this vault held no open point and was removed. The new `## Open` section points to [[knowledge/state#Open work]], which already carries the vault's open work, so the list is not duplicated. [[knowledge/index]] lost the handoff row and routes the next step to that section. The entry that instantiated the vault keeps its mention of the handoff as written.
+
+## 2026-12-10 — Six sentences of the outline follow the revised expose
+
+The expose in the Obsidian vault had been revised in October 2026 in six sentences that the outline still carried in their earlier wording. The operator decided on 2026-12-10 that the outline takes the revised wording, so that the vault copy can be removed. One revision changes the sense slightly: the sentence on the object of evaluation in the chapter on verification no longer says "often". The preamble of `knowledge/outline.md` now names the origin of the expose.

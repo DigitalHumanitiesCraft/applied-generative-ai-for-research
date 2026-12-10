@@ -15,7 +15,7 @@ related: [specification, state, project, plan]
 
 # Outline
 
-The canonical outline of the book, carried over verbatim from the expose that the project wrote before this repository existed. It is the reference the chapter register in [[knowledge/state]] and the chapter skeleton in `40_output/` are built from, and the chapter descriptions below are the seed text of the skeleton files. A change to the structure of the book is made here first and then propagated to the register and the skeleton.
+The canonical outline of the book, carried over from the expose that the project wrote before this repository existed. The expose was taken on 2026-08-01 from the section "Outline Book" of the review document of the Promptotyping paper, and six sentences follow its revision of October 2026. It is the reference the chapter register in [[knowledge/state]] and the chapter skeleton in `40_output/` are built from, and the chapter descriptions below are the seed text of the skeleton files. A change to the structure of the book is made here first and then propagated to the register and the skeleton.
 
 ## Expose
 
@@ -27,7 +27,7 @@ This book develops a methodological framework for **applied generative AI for re
 The argument develops through a progression from Prompting and Prompt Engineering to Context Engineering, Knowledge Engineering, and Agentic Engineering. Prompt Engineering concerns the iterative design and evaluation of input sequences for defined tasks. Context Engineering determines which information is selected, generated, structured, and made available during a particular interaction or workflow. Knowledge Engineering addresses the more persistent problem of how research knowledge, evidence, concepts, relations, assumptions, decisions, and rules are represented and maintained across interactions. Agentic Engineering concerns the organisation of work in environments in which models can inspect repositories, use tools, execute commands, modify files, evaluate outputs, and continue across several steps between human interventions.
 At the centre of the framework is the **Grounded Vault**, a versioned, source-bound, inspectable, and agent-operable knowledge environment. It brings together research sources, structured data, scholarly descriptions, requirements, design decisions, process records, action instructions, and verification materials. A Grounded Vault separates evidence from interpretation, relatively stable project knowledge from volatile instructions, and curated scholarly judgement from deterministically generated reports. It is not defined by a particular software application. It may be implemented through a file system, Git repository, Markdown environment, Obsidian vault, or comparable infrastructure, provided that its knowledge remains traceable, revisable, governed, and usable by both scholars and computational agents.
 Within this wider framework, the book develops **Promptotyping** as an iterative, document-driven research method for translating structured research data, scholarly context, and project-specific requirements into inspectable and verifiable research artefacts. Promptotyping integrates Requirements Engineering, Context Engineering, Knowledge Engineering, agentic implementation, deterministic validation, and critical scholarly verification. It proceeds through four recurring forms of work: Preparation gathers sources, data, standards, research questions, and requirements; Exploration examines what the data affords, what it cannot support, and which representational alternatives are appropriate; Distillation expresses the project’s current understanding through persistent Promptotyping Documents; and Implementation derives transformations, tests, code, and interfaces from those documents. Findings made during implementation return to the documents, the assumptions developed during Exploration, or the preparation of the source material.
-The book distinguishes several forms of authority and assessment. Deterministic validation can establish properties that have been formalised as rules. LLM-mediated review can extend the coverage of comparison, testing, critique, and anomaly detection. Neither can independently authorise interpretations whose validity depends on source criticism, contextual knowledge, or disciplinary judgement. The **Critical Expert** therefore remains responsible for modelling, specification, evaluation of alternatives, contextualisation, and scholarly acceptance. Human participation is not treated as a generic final checkpoint but as a differentiated form of expertise whose authority depends on the question being decided.
+The book distinguishes several forms of authority and assessment. Deterministic validation can establish properties that have been formalised as rules. LLM-mediated review can extend the coverage of comparison, testing, critique, and anomaly detection. Neither can independently authorise interpretations whose validity depends on source criticism, contextual knowledge, or disciplinary judgement. The **Critical Expert** therefore remains responsible for modelling, specification, evaluation of alternatives, contextualisation, and scholarly acceptance. Human participation is treated as a differentiated form of expertise whose authority depends on the question being decided.
 The empirical basis comprises repository-documented projects, teaching cases, research software experiments, digital editions, ontology work, historical data interfaces, multimodal transcription pipelines, and evaluation environments developed over several years. These materials are analysed comparatively to identify recurring knowledge structures, workflows, artefact types, failure modes, and boundary conditions. A worked example follows one research project from the formulation of a research question and inspection of structured data through the construction of a Grounded Vault, the development of project documents, agentic implementation, failure analysis, revision, verification, publication, and possible handover to Research Software Engineering.
 The book argues that generative systems do not automate a neutral transition from research data to software or scholarly claims. Research data are already selective and purpose-bound representations, while computational artefacts operationalise particular distinctions, assumptions, and forms of inquiry. Applied generative AI becomes methodologically defensible when these translations remain persistent, versioned, inspectable, revisable, and attributable. Its contribution is therefore best understood as an amplification of scholarly and technical competence rather than its replacement. When generated artefacts become durable, institutionally operated, security-relevant, maintained for external users, or dependent on shared infrastructure, the method reaches its boundary and enters the domain of Research Software Engineering.
 -----
@@ -90,7 +90,7 @@ The chapter examines:
   - model and product versioning;
   - proprietary infrastructure and reproducibility;
   - the attribution of system-level capabilities to models.
-This distinction is essential for research because the object being evaluated is often not a model in isolation but a changing sociotechnical system.
+This distinction is essential for research because the object being evaluated is a changing sociotechnical system rather than a model in isolation.
 ## Chapter 3
 ### Knowledge, Evidence, and Epistemic Authority
 This chapter examines what it means to say that a language model “knows” something. It distinguishes among parametric patterns acquired during training, information supplied in context, retrieved evidence, generated hypotheses, and externally verified claims.
@@ -109,7 +109,7 @@ It concludes by distinguishing productive model participation from epistemic aut
 ## From Prompting to Grounded Knowledge
 ## Chapter 4
 ### Prompting and Prompt Engineering
-Prompting is introduced as the construction of an input sequence that conditions a model’s output distribution. It includes not only direct instructions but also examples, data, constraints, terminology, ordering, formatting rules, and interaction history.
+Prompting is introduced as the construction of an input sequence that conditions a model’s output distribution. It includes direct instructions, examples, data, constraints, terminology, ordering, formatting rules, and interaction history.
 The chapter distinguishes informal prompting from **Prompt Engineering**, defined as the iterative design and evaluation of input sequences for a specified task. Prompt Engineering requires more than discovering persuasive formulations. It involves defining the task, specifying expected outputs, constructing representative cases, testing failures, comparing variants, and documenting changes.
 The chapter covers:
   - instructions, data, examples, and constraints;
@@ -147,7 +147,7 @@ The complete research data remain the evidential and computational basis. The mo
 ### Knowledge Engineering for Generative Research
 Context Engineering determines what is made available during a particular interaction. Knowledge Engineering addresses the prior and more persistent question of how project knowledge is represented, maintained, related, validated, and made reusable across interactions.
 This chapter distinguishes information, evidence, knowledge, assumptions, rules, requirements, and decisions. It discusses formal and semi-formal knowledge representation, including controlled vocabularies, schemas, ontologies, structured documents, and task-specific conceptual models.
-The chapter argues that successful agentic work depends not merely on retrieving more information but on maintaining a governed knowledge layer in which:
+The chapter argues that successful agentic work requires a governed knowledge layer beyond simple information retrieval, in which:
   - concepts and relations are explicit;
   - provenance can be inspected;
   - stable descriptions are distinguished from provisional assumptions;
@@ -488,7 +488,7 @@ The chapter proceeds through:
 16. verification by the Critical Expert;
 17. publication and provenance documentation;
 18. decision between closure, maintenance, and RSE handover.
-The worked example demonstrates not only how to produce an artefact but how to diagnose why a generated artefact is wrong and where a persistent correction belongs.
+The worked example demonstrates how to produce an artefact, diagnose why a generated artefact is wrong, and identify where a persistent correction belongs.
 Detailed commands, files, prompts, screenshots, exercises, and alternative implementations are provided in a companion repository rather than reproduced in full within the monograph.
 ## Chapter 22
 ### From Promptotype to Research Software Engineering
@@ -540,7 +540,7 @@ The chapter examines:
   - archived outputs;
   - provenance declarations;
   - and publication strategies.
-Sustainability requires preserving not only generated code but also the knowledge and decisions from which that code was derived.
+Sustainability requires preserving generated code together with the knowledge and decisions from which that code was derived.
 ## Chapter 24
 ### Amplification, Responsibility, and the Limits of Externalisation
 Promptotyping externalises parts of the translation between scholarly knowledge and computational implementation. It does not externalise all scholarly competence.
